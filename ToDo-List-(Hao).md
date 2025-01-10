@@ -1,0 +1,4 @@
+- Create the packages.yml file
+- Add the code for correctly adjusting the datetimes according to the timezone 'America/Los Angeles'
+- Check if Matplotlib can be replaced by Seaborn
+- 
